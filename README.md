@@ -15,11 +15,15 @@
   <a href="#日本語">日本語</a>
 </p>
 
+<p align="center">
+  <a href="https://glama.ai/mcp/connectors/app.employeestore/employee-store"><img src="https://glama.ai/mcp/connectors/app.employeestore/employee-store/badges/score.svg" alt="Employee Store MCP connector on Glama"></a>
+</p>
+
 ```
 https://employeestore.app/api/mcp
 ```
 
-[Employee Store](https://employeestore.app) is a Japanese media site, run by NexAI Inc., that compares AI tools for work using only what each tool's official site and pricing page say, and records the date it checked them. This MCP server lets Claude, ChatGPT, Codex, Cursor, VS Code, Gemini CLI and other MCP clients search and compare that data inside a conversation.
+[Employee Store](https://employeestore.app) is a Japanese media site, run by NexAI Inc., that compares AI tools for work using only what each tool's official site and pricing page say, and records the date it checked them. This MCP server lets Claude, ChatGPT, Codex, Cursor, VS Code, Gemini CLI, Cline and other MCP clients search and compare that data inside a conversation.
 
 This repository holds **configuration and documentation only** (client configs, a Gemini CLI extension, a Cursor plugin manifest, the MCP Registry `server.json` and logos). The server itself is hosted by Employee Store; there is nothing to build or run.
 
@@ -127,6 +131,25 @@ gemini mcp add --transport http --scope user employee-store https://employeestor
 
 Docs: [Gemini CLI extensions](https://geminicli.com/docs/extensions/) · [MCP servers](https://geminicli.com/docs/tools/mcp-server/)
 
+### Cline
+
+In the Cline panel: **MCP Servers → Remote Servers**, enter the name `employee-store`, the URL `https://employeestore.app/api/mcp`, choose **Streamable HTTP**, then **Add Server**. Or add to `cline_mcp_settings.json`:
+
+```json
+{
+  "mcpServers": {
+    "employee-store": {
+      "type": "streamableHttp",
+      "url": "https://employeestore.app/api/mcp",
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}
+```
+
+Set `"type": "streamableHttp"` explicitly; without it Cline uses the legacy SSE transport. Docs: [Cline remote servers](https://docs.cline.bot/mcp/connecting-to-a-remote-server). Agents can follow [llms-install.md](llms-install.md).
+
 ### Other clients
 
 Add `https://employeestore.app/api/mcp` as a Streamable HTTP server with no authentication. The server is stateless: it answers the 2026-07-28 protocol and earlier versions that start with `initialize`.
@@ -165,6 +188,7 @@ The data is in Japanese. Product names work in any language; for topics, Japanes
 | `server.json` | Entry in the official MCP Registry (`app.employeestore/employee-store`) |
 | `gemini-extension.json`, `GEMINI.md` | Gemini CLI extension (remote server via `httpUrl`) and its context note |
 | `.cursor-plugin/plugin.json`, `mcp.json` | Cursor plugin manifest and its MCP server config |
+| `llms-install.md` | Setup steps for AI agents (Cline and others) |
 | `assets/` | Logos: 400×400 and 512×512 PNG, light and dark, plus SVG |
 
 ## License
