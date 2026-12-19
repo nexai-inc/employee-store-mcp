@@ -169,7 +169,7 @@ The data is in Japanese. Product names work in any language; for topics, Japanes
 
 ## License
 
-MIT for the configuration files and documentation in this repository. See [LICENSE](LICENSE). The Employee Store name and logo, and the data returned by the server, are not covered by this license.
+MIT for the configuration files and documentation in this repository. See [LICENSE](LICENSE) and [NOTICE](NOTICE). The Employee Store name and logo, and the data returned by the server, are not covered by this license.
 
 ---
 

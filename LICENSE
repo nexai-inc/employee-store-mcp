@@ -19,11 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-Scope: the MIT license above covers only the configuration files and documentation in
-this repository (README.md, GEMINI.md, server.json, gemini-extension.json,
-mcp.json and .cursor-plugin/plugin.json). It does not cover the Employee Store
-service, its application code, the data returned by the MCP server, or the
-Employee Store name and logo (assets/), which remain the property of NexAI Inc.
