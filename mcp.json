@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "employee-store": {
+      "url": "https://employeestore.app/api/mcp"
+    }
+  }
+}

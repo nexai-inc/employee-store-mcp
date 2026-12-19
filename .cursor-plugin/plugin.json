@@ -1,0 +1,22 @@
+{
+  "name": "employee-store",
+  "displayName": "Employee Store",
+  "version": "1.0.0",
+  "description": "Look up Japanese AI tool comparison data (pricing, free plans, Japanese support, checked dates) and AI agent Skills from Employee Store. Read-only remote MCP server, no sign-in.",
+  "author": {
+    "name": "NexAI Inc.",
+    "email": "contact@nexai.jp"
+  },
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "ai-tools",
+    "comparison",
+    "pricing",
+    "japan",
+    "japanese",
+    "skills",
+    "read-only"
+  ],
+  "logo": "assets/logo-512.png"
+}

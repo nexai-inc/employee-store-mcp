@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.employeestore/employee-store",
+  "title": "Employee Store",
+  "description": "Japanese AI tool comparison data: pricing, free plans, Japanese support, checked dates. Read-only.",
+  "version": "1.0.0",
+  "websiteUrl": "https://employeestore.app/mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://employeestore.app/api/mcp"
+    }
+  ]
+}

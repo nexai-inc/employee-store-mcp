@@ -1,0 +1,12 @@
+{
+  "name": "employee-store-mcp",
+  "version": "1.0.0",
+  "description": "Japanese AI tool comparison data from Employee Store: pricing, free plans, Japanese support and checked dates. Read-only remote MCP server, no sign-in.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "employee-store": {
+      "httpUrl": "https://employeestore.app/api/mcp",
+      "timeout": 30000
+    }
+  }
+}
